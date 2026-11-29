@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-29",
+  "lessonNumber": 4,
+  "category": "AI Prompt Engineering",
+  "topic": "Instruct AI to flag missing information",
+  "title": "Ask AI to flag gaps",
+  "tip": "Ask your AI assistant to identify missing information instead of assuming details when drafting content.",
+  "imageUrl": "https://raw.githubusercontent.com/ahmedsayed-ops/ai-tips-assets/main/lessons/AI_EVERYDAY_2026-11-29.jpg",
+  "approvedBy": "ahmedsayed-ops",
+  "qa": "PASS"
+}
